@@ -1,2 +1,2 @@
 Install
-* Overview
+* [Overview](https://github.com/NoIdeer/PHPgsm/wiki/Install-Overview)
